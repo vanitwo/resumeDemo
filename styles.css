@@ -1,0 +1,211 @@
+:root {
+            --alliance-blue: #0078ff;
+            --alliance-gold: #ffd100;
+            --dwarf-copper: #b87333;
+            --dwarf-bronze: #cd7f32;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            padding-top: 76px;
+            background: linear-gradient(rgba(10, 10, 20, 0.9), rgba(10, 10, 20, 0.9)), 
+                        url('https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80') no-repeat center center fixed;
+            background-size: cover;
+            color: #f0e6d2;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .navbar {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+        }
+        
+        .section-title {
+            color: var(--alliance-gold);
+            border-bottom: 2px solid var(--dwarf-bronze);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .skill-card {
+            background: rgba(30, 35, 40, 0.7);
+            border: 1px solid var(--dwarf-copper);
+            border-radius: 8px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            height: 100%;
+        }
+        
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+        }
+        
+        .skill-icon {
+            font-size: 2.5rem;
+            color: var(--alliance-gold);
+            margin-bottom: 15px;
+        }
+        
+        .character-img {
+            border: 5px solid var(--dwarf-bronze);
+            border-radius: 50%;
+            box-shadow: 0 0 20px rgba(184, 115, 51, 0.5);
+        }
+        
+        .quote-block {
+            background: rgba(30, 35, 40, 0.7);
+            border-left: 4px solid var(--alliance-blue);
+            padding: 20px;
+            margin: 30px 0;
+            font-style: italic;
+        }
+        
+        .personal-info {
+            background: rgba(30, 35, 40, 0.7);
+            border-radius: 8px;
+            padding: 25px;
+            border: 1px solid var(--dwarf-copper);
+        }
+        
+        .info-item {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .info-icon {
+            color: var(--alliance-gold);
+            margin-right: 10px;
+            width: 25px;
+        }
+        
+        footer {
+            background: rgba(20, 15, 0, 0.8);
+            border-top: 2px solid var(--dwarf-bronze);
+        }
+        
+        .btn-alliance {
+            background: linear-gradient(to bottom, var(--alliance-blue), #005cc5);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        .btn-alliance:hover {
+            background: linear-gradient(to bottom, #005cc5, var(--alliance-blue));
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 120, 255, 0.4);
+        }
+        
+        .nav-link {
+            color: #f0e6d2 !important;
+            transition: color 0.3s;
+            position: relative;
+        }
+        
+        .nav-link:hover {
+            color: var(--alliance-gold) !important;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--alliance-gold);
+            transition: width 0.3s;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        :root {
+            --gnomeregan-blue: #3a506b;
+            --alliance-gold: #ffcc00;
+            --dwarven-brown: #8b4513;
+            --deep-red: #8b0000;
+        }
+        
+        body {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.unsplash.com/photo-1534423861386-85a16f5d13fd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-attachment: fixed;
+            color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+        }
+        
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background: var(--alliance-gold);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -3px;
+        }
+        
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            width: 50%;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.5s ease, transform 0.5s ease;
+        }
+        
+        .timeline-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .timeline-item:nth-child(odd) {
+            left: 0;
+        }
+        
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+        
+        .timeline-content {
+            padding: 20px;
+            background: rgba(58, 80, 107, 0.7);
+            border-radius: 10px;
+            border: 1px solid rgba(255, 204, 0, 0.3);
+        }
+        
+        .timeline-date {
+            color: var(--alliance-gold);
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        @media (max-width: 768px) {
+            .timeline::after {
+                left: 31px;
+            }
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            .timeline-item:nth-child(even) {
+                left: 0;
+            }
+        }
